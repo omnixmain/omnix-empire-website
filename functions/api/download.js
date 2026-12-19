@@ -8,8 +8,7 @@ const DIRECT_DOWNLOADS = {
 
 const KNOWN_APPS = {
   ott: "https://www.mediafire.com/file/1ryz5n6ezr8z89z/OMNIX_OTT_v40_4.0.1_Release_19-12-2026.apk/file",
-  "omnix-ott": "https://www.mediafire.com/file/1ryz5n6ezr8z89z/OMNIX_OTT_v40_4.0.1_Release_19-12-2026.apk/file",
-  om18x: "https://www.mediafire.com/file/iq8ov5xfj11mmqu/OM18X_v1.2_2026-11-10.apk/file"
+  "omnix-ott": "https://www.mediafire.com/file/1ryz5n6ezr8z89z/OMNIX_OTT_v40_4.0.1_Release_19-12-2026.apk/file"
 };
 
 const CORS_HEADERS = {

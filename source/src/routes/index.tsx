@@ -2,20 +2,19 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState, type ReactNode } from "react";
 import {
   Send, Download, Film, Tv, Trophy, Gauge, PictureInPicture2, MonitorSmartphone, LogIn,
-  Gift, UserX, Globe, Users, PlayCircle, Smartphone, Flame, Crown, Shield, Camera as Instagram, PlaySquare as Youtube, X,
+  Crown, Shield, Camera as Instagram, PlaySquare as Youtube, X,
 } from "lucide-react";
 import logo from "@/assets/omnix-empire-logo.jpg.asset.json";
 import ottLogo from "@/assets/omnix-ott-logo.png.asset.json";
-import om18xLogo from "@/assets/om18x.jpg.asset.json";
 import devices from "@/assets/OMNIX_Wireframe_TV_Mobile.png.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "OMNIX EMPIRE | Official Home of OMNIX OTT & OM18X" },
-      { name: "description", content: "Official OMNIX EMPIRE website. Download OMNIX OTT v4.0.1 and OM18X, and join our Telegram channels." },
+      { title: "OMNIX EMPIRE | Official Home of OMNIX OTT" },
+      { name: "description", content: "Official OMNIX EMPIRE website. Download OMNIX OTT v4.0.1 and join our Telegram channels." },
       { property: "og:title", content: "OMNIX EMPIRE | Rule Your Entertainment" },
-      { property: "og:description", content: "Download OMNIX OTT & OM18X — official OMNIX EMPIRE apps for Android, TV and Firestick." },
+      { property: "og:description", content: "Download OMNIX OTT — official OMNIX EMPIRE app for Android, TV and Firestick." },
     ],
   }),
   component: Index,
@@ -126,9 +125,6 @@ function Index() {
     window.addEventListener("scroll", f);
     return () => window.removeEventListener("scroll", f);
   }, []);
-  const ageGate = (e: React.MouseEvent) => {
-    if (!window.confirm("OM18X is for adults only. Are you 18 years or older?")) e.preventDefault();
-  };
 
   return (
     <div className="relative min-h-screen text-foreground">
@@ -142,7 +138,6 @@ function Index() {
           </a>
           <div className="hidden items-center gap-7 text-sm md:flex">
             <a href="#ott" className="hover:text-primary">OMNIX OTT</a>
-            <a href="#om18x" className="font-semibold text-accent">OM18X 18+</a>
             <a href="#channels" className="hover:text-primary">Channels</a>
           </div>
           <a href={TG_MAIN} target="_blank" rel="noreferrer" className="bg-gold inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-bold text-primary-foreground">
@@ -168,9 +163,6 @@ function Index() {
         <div className="animate-rise mt-9 flex flex-wrap justify-center gap-4 [animation-delay:.6s]">
           <a href="#ott" className="bg-gold shadow-gold inline-flex items-center gap-2 rounded-full px-7 py-4 font-bold text-primary-foreground transition hover:scale-105">
             <Download className="h-5 w-5" /> OMNIX OTT
-          </a>
-          <a href="#om18x" className="inline-flex items-center gap-2 rounded-full border border-accent/60 px-7 py-4 font-bold text-accent transition hover:scale-105 hover:bg-accent/10">
-            <Flame className="h-5 w-5" /> OM18X (18+)
           </a>
           <a href={TG_MAIN} target="_blank" rel="noreferrer" className="glass inline-flex items-center gap-2 rounded-full px-7 py-4 font-bold transition hover:scale-105">
             <Send className="h-5 w-5" /> Telegram
@@ -201,23 +193,6 @@ function Index() {
           { icon: <PictureInPicture2 className="h-5 w-5" />, title: "Picture-in-Picture" },
           { icon: <MonitorSmartphone className="h-5 w-5" />, title: "Cross-Platform" },
           { icon: <LogIn className="h-5 w-5" />, title: "IPTV Login Support" },
-        ]}
-      />
-
-      <AppCard
-        id="om18x" hot img={om18xLogo.url} name="OM18X" tag="100% Free • No Subscription • No Login"
-        desc="Fully free video streaming with top models and worldwide categories in high quality. Adults only (18+)."
-        badges={["18+ ONLY", "NEW RELEASE", "100% FREE"]}
-        stats={[["Size", "11.37 MB"], ["Version", "v1.2"], ["Release", "10-11-2026"], ["Access", "Free"]]}
-        link="https://www.mediafire.com/file/iq8ov5xfj11mmqu/OM18X_v1.2_2026-11-10.apk/file"
-        onDownload={ageGate}
-        features={[
-          { icon: <Gift className="h-5 w-5" />, title: "100% Fully Free", text: "No subscriptions, no fees." },
-          { icon: <UserX className="h-5 w-5" />, title: "No Login Required", text: "One-tap stream, no sign-up." },
-          { icon: <Globe className="h-5 w-5" />, title: "Worldwide Categories", text: "Rich international variety." },
-          { icon: <Users className="h-5 w-5" />, title: "Many Models", text: "Diverse models and stars." },
-          { icon: <PlayCircle className="h-5 w-5" />, title: "Smooth Playback", text: "High-speed servers." },
-          { icon: <Smartphone className="h-5 w-5" />, title: "Lightweight", text: "Only 11.37 MB on Android." },
         ]}
       />
 
