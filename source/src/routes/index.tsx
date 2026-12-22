@@ -181,9 +181,9 @@ function Index() {
         id="ott" img={ottLogo.url} name="OMNIX OTT" tag="The Ultimate All-in-One Entertainment Hub"
         desc="Movies, TV Shows, Live TV, Sports, Anime and more — on Mobile, Tablet, Firestick and Android TV."
         badges={["LIVE NOW", "FEATURED"]}
-        stats={[["Size", "31.91 MB"], ["Version", "4.0.1 (40)"], ["Update", "19-12-2026"]]}
-        link="https://github.com/omnixmain/omnix-empire-website/releases/download/v4.0.1/OMNIX_OTT_v40_4.0.1_Release_19-12-2026.apk"
-        link2="https://www.mediafire.com/file/1ryz5n6ezr8z89z/OMNIX_OTT_v40_4.0.1_Release_19-12-2026.apk/file"
+        stats={[["Size", "31.91 MB"], ["Version", "4.0.1 (40)"], ["Update", "22-12-2026"]]}
+        link="https://github.com/omnixmain/omnix-empire-website/releases/download/v4.0.1/OMNIX_OTT_v40_4.0.1_Release_22-12-2026.apk"
+        link2="https://www.mediafire.com/file/uk17zq443n7smb4/OMNIX_OTT_v40_4.0.1_Release_22-12-2026.apk/file"
         link2Label="MediaFire Mirror"
         features={[
           { icon: <Film className="h-5 w-5" />, title: "15000+ Movies, Series & Shows" },

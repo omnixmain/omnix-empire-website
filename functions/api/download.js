@@ -2,13 +2,13 @@
 // High-speed direct APK downloader and MediaFire resolver
 
 const DIRECT_DOWNLOADS = {
-  ott: "https://github.com/omnixmain/omnix-empire-website/releases/download/v4.0.1/OMNIX_OTT_v40_4.0.1_Release_19-12-2026.apk",
-  "omnix-ott": "https://github.com/omnixmain/omnix-empire-website/releases/download/v4.0.1/OMNIX_OTT_v40_4.0.1_Release_19-12-2026.apk"
+  ott: "https://github.com/omnixmain/omnix-empire-website/releases/download/v4.0.1/OMNIX_OTT_v40_4.0.1_Release_22-12-2026.apk",
+  "omnix-ott": "https://github.com/omnixmain/omnix-empire-website/releases/download/v4.0.1/OMNIX_OTT_v40_4.0.1_Release_22-12-2026.apk"
 };
 
 const KNOWN_APPS = {
-  ott: "https://www.mediafire.com/file/1ryz5n6ezr8z89z/OMNIX_OTT_v40_4.0.1_Release_19-12-2026.apk/file",
-  "omnix-ott": "https://www.mediafire.com/file/1ryz5n6ezr8z89z/OMNIX_OTT_v40_4.0.1_Release_19-12-2026.apk/file"
+  ott: "https://www.mediafire.com/file/uk17zq443n7smb4/OMNIX_OTT_v40_4.0.1_Release_22-12-2026.apk/file",
+  "omnix-ott": "https://www.mediafire.com/file/uk17zq443n7smb4/OMNIX_OTT_v40_4.0.1_Release_22-12-2026.apk/file"
 };
 
 const CORS_HEADERS = {
@@ -58,7 +58,7 @@ export async function onRequest(context) {
   }
 
   // If URL matches OTT, use direct GitHub Release link directly
-  if (targetUrl.includes("1ryz5n6ezr8z89z") || targetUrl.includes("4b2otblaj8l6cmw") || targetUrl.includes("mxrvgvzynvig3w0") || targetUrl.includes("r6g9x3ws0tfp5vc") || targetUrl.includes("pi4k9xoqrb43bg3") || targetUrl.includes("nscwqatt4zhupni") || targetUrl.includes("9nuweqr7xkvk462") || targetUrl.includes("kkcfxwtsxnm4qt8") || targetUrl.includes("OMNIX_OTT")) {
+  if (targetUrl.includes("uk17zq443n7smb4") || targetUrl.includes("1ryz5n6ezr8z89z") || targetUrl.includes("4b2otblaj8l6cmw") || targetUrl.includes("mxrvgvzynvig3w0") || targetUrl.includes("r6g9x3ws0tfp5vc") || targetUrl.includes("pi4k9xoqrb43bg3") || targetUrl.includes("nscwqatt4zhupni") || targetUrl.includes("9nuweqr7xkvk462") || targetUrl.includes("kkcfxwtsxnm4qt8") || targetUrl.includes("OMNIX_OTT")) {
     const directUrl = DIRECT_DOWNLOADS.ott;
     if (wantsJson) {
       return new Response(JSON.stringify({ success: true, directUrl }), {
